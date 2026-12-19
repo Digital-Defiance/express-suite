@@ -26,6 +26,15 @@
     },
     {
       "path": "./packages/digitaldefiance-mongoose-types"
+    },
+    {
+      "path": "./packages/digitaldefiance-express-suite-pq-crypto"
+    },
+    {
+      "path": "./packages/digitaldefiance-express-suite-voting"
+    },
+    {
+      "path": "./packages/digitaldefiance-express-suite-member"
     }
   ]
 }

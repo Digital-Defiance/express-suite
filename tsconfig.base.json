@@ -42,6 +42,30 @@
       ],
       "@digitaldefiance/node-express-suite-mongo": [
         "packages/digitaldefiance-node-express-suite-mongo/src/index.ts"
+      ],
+      "@digitaldefiance/express-suite-voting": [
+        "packages/digitaldefiance-express-suite-voting/src/index.ts"
+      ],
+      "@digitaldefiance/express-suite-voting/node": [
+        "packages/digitaldefiance-express-suite-voting/src/node/index.ts"
+      ],
+      "@digitaldefiance/express-suite-voting/ecies": [
+        "packages/digitaldefiance-express-suite-voting/src/ecies.ts"
+      ],
+      "@digitaldefiance/express-suite-voting/pq": [
+        "packages/digitaldefiance-express-suite-voting/src/pq.ts"
+      ],
+      "@digitaldefiance/express-suite-member": [
+        "packages/digitaldefiance-express-suite-member/src/index.ts"
+      ],
+      "@digitaldefiance/express-suite-member/pq": [
+        "packages/digitaldefiance-express-suite-member/src/pq/index.ts"
+      ],
+      "@digitaldefiance/express-suite-member/ecies": [
+        "packages/digitaldefiance-express-suite-member/src/ecies/index.ts"
+      ],
+      "@digitaldefiance/express-suite-member/testing": [
+        "packages/digitaldefiance-express-suite-member/src/testing/index.ts"
       ]
     }
   }

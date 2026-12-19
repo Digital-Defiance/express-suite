@@ -43,3 +43,12 @@
 [submodule "digitaldefiance-eecp-burnbag"]
 	path = digitaldefiance-eecp-burnbag
 	url = https://github.com/Digital-Defiance/digitaldefiance-eecp-burnbag.git
+[submodule "packages/digitaldefiance-express-suite-pq-crypto"]
+	path = packages/digitaldefiance-express-suite-pq-crypto
+	url = https://github.com/Digital-Defiance/express-suite-pq-crypto.git
+[submodule "packages/digitaldefiance-express-suite-voting"]
+	path = packages/digitaldefiance-express-suite-voting
+	url = https://github.com/Digital-Defiance/express-suite-voting.git
+[submodule "packages/digitaldefiance-express-suite-member"]
+	path = packages/digitaldefiance-express-suite-member
+	url = https://github.com/Digital-Defiance/express-suite-member.git

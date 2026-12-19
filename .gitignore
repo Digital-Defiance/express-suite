@@ -52,3 +52,8 @@ Thumbs.db
 # Greenlock / Let's Encrypt
 .greenlockrc
 greenlock.d/
+
+test-output
+
+# Local verdaccio users (credentials)
+.verdaccio/htpasswd

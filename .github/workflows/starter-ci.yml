@@ -28,11 +28,11 @@ jobs:
         run: corepack enable
       - name: Install dependencies
         run: yarn install --immutable
-      # The starter's jest config maps these libraries to their dist output.
+      # The starter's jest and tsconfig map i18n-lib to its dist output. The
+      # starter itself imports no other suite library (generated apps install
+      # the suite packages from the registry).
       - name: Build libraries the starter tests depend on
-        run: >-
-          npx nx run-many -t build
-          -p digitaldefiance-i18n-lib,digitaldefiance-suite-core-lib,digitaldefiance-ecies-lib
+        run: npx nx run-many -t build -p digitaldefiance-i18n-lib
       - name: Build
         run: yarn build
         working-directory: packages/digitaldefiance-express-suite-starter
